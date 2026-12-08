@@ -1,0 +1,5 @@
+{
+  "_comment": "bloat_patterns : si la liste est non vide, elle REMPLACE celle du script. protected_patterns : s'AJOUTE a la liste de securite.",
+  "protected_patterns": [],
+  "bloat_patterns": []
+}
